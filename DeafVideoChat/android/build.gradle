@@ -1,0 +1,27 @@
+// Top-level build file
+buildscript {
+    ext.kotlin_version = "1.9.10"
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath "com.android.tools.build:gradle:8.1.4"
+        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
+        classpath "com.google.gms:google-services:4.4.0"
+        classpath "com.google.firebase:firebase-crashlytics-gradle:2.9.9"
+    }
+}
+
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+        maven { url "https://jitpack.io" }
+        maven { url "https://maven.pkg.github.com/livekit/client-sdk-android" }
+    }
+}
+
+task clean(type: Delete) {
+    delete rootProject.buildDir
+}

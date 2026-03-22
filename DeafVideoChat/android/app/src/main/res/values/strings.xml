@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SignBridge</string>
+    <string name="tagline">Breaking barriers, one sign at a time</string>
+    <string name="default_notification_channel_id">deaf_video_chat_calls</string>
+
+    <!-- Auth -->
+    <string name="welcome_back">Welcome Back</string>
+    <string name="login_subtitle">Sign in to connect with your loved ones</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="login">Sign In</string>
+    <string name="create_account">Create Account</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="dont_have_account">Don\'t have an account? Register</string>
+    <string name="already_have_account">Already have an account? Sign In</string>
+    <string name="i_am_deaf">I am Deaf / Hard of Hearing</string>
+    <string name="deaf_toggle_desc">Enable sign language features for your calls</string>
+    <string name="your_sign_language">Your Sign Language</string>
+    <string name="preferred_spoken_language">Preferred Spoken Language</string>
+    <string name="password_reset_sent">Password reset email sent. Check your inbox.</string>
+
+    <!-- Home -->
+    <string name="contacts">Contacts</string>
+    <string name="search_contacts">Search contacts…</string>
+    <string name="no_contacts">No contacts found.\nOthers will appear here after they register.</string>
+    <string name="deaf_user">Deaf / Hard of Hearing</string>
+    <string name="hearing_user">Hearing</string>
+    <string name="deaf">Deaf</string>
+    <string name="hearing">Hearing</string>
+    <string name="online">● Online</string>
+    <string name="offline">● Offline</string>
+
+    <!-- Video Call -->
+    <string name="calling">Calling…</string>
+    <string name="connecting">Connecting…</string>
+    <string name="connected">Connected</string>
+    <string name="reconnecting">Reconnecting…</string>
+    <string name="translation">LIVE TRANSLATION</string>
+    <string name="you_said">You said: %1$s</string>
+    <string name="they_signed">They signed: %1$s</string>
+    <string name="avatar_slowed">Avatar speed slowed</string>
+    <string name="call_in_progress">Call in progress</string>
+    <string name="tap_to_return">Tap to return to call</string>
+
+    <!-- Incoming Call -->
+    <string name="incoming_call">Incoming Call</string>
+    <string name="calling_you">%1$s is calling you</string>
+    <string name="video_call">Video Call</string>
+    <string name="deaf_video_call">Deaf Video Call (Sign Language)</string>
+    <string name="accept">Accept</string>
+    <string name="decline">Decline</string>
+
+    <!-- Settings -->
+    <string name="settings">Settings</string>
+    <string name="profile">Profile</string>
+    <string name="accessibility">Accessibility</string>
+    <string name="language_settings">Language Settings</string>
+    <string name="deaf_mode">Deaf Mode</string>
+    <string name="deaf_mode_desc">Show sign avatar and subtitles during calls</string>
+    <string name="flash_alert">Flash Alert for Calls</string>
+    <string name="flash_alert_desc">Flash the camera LED for incoming calls</string>
+    <string name="sign_language">Sign Language</string>
+    <string name="spoken_language">Spoken Language</string>
+    <string name="avatar_speed">Avatar Animation Speed</string>
+    <string name="notifications">Push Notifications</string>
+    <string name="save_settings">Save Settings</string>
+    <string name="display_name">Display Name</string>
+    <string name="settings_saved">Settings saved successfully!</string>
+
+    <!-- Errors -->
+    <string name="error_invalid_email">Please enter a valid email address</string>
+    <string name="error_invalid_password">Password must be at least 6 characters</string>
+    <string name="error_passwords_mismatch">Passwords do not match</string>
+    <string name="error_name_too_short">Name must be at least 2 characters</string>
+    <string name="error_login_failed">Login failed. Please check your credentials.</string>
+    <string name="error_register_failed">Registration failed. Please try again.</string>
+    <string name="error_call_failed">Failed to initiate call. Please try again.</string>
+    <string name="error_permissions_required">Camera and microphone permissions are required for video calls.</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_load_settings">Failed to load settings</string>
+    <string name="error_save_settings">Failed to save settings</string>
+</resources>

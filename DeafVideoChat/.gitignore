@@ -1,0 +1,34 @@
+# Android
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+*.jks
+*.keystore
+
+# Firebase secrets - NEVER commit these
+android/app/google-services.json
+backend/service-account.json
+backend/.env
+
+# Node.js
+node_modules/
+npm-debug.log
+.npm
+
+# Build outputs
+android/app/build/
+android/build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# TFLite models (large files - distribute separately)
+*.tflite
+*.task

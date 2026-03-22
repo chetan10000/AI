@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Colors -->
+    <color name="colorPrimary">#5B6BF5</color>
+    <color name="colorPrimaryDark">#3D4EE0</color>
+    <color name="colorAccent">#FF6B6B</color>
+    <color name="colorSecondary">#4ECDC4</color>
+
+    <!-- Backgrounds -->
+    <color name="background">#F5F7FF</color>
+    <color name="cardBackground">#FFFFFF</color>
+    <color name="callBackground">#0D1117</color>
+    <color name="cameraOffBg">#CC1A1A2E</color>
+
+    <!-- Text -->
+    <color name="textPrimary">#1A1A2E</color>
+    <color name="textSecondary">#6B7280</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Call Actions -->
+    <color name="callEndRed">#E53935</color>
+    <color name="callAcceptGreen">#43A047</color>
+
+    <!-- Status -->
+    <color name="colorOnline">#4CAF50</color>
+    <color name="colorOffline">#9E9E9E</color>
+
+    <!-- Badge colors -->
+    <color name="badgeDeaf">#5B6BF5</color>
+    <color name="badgeHearing">#4ECDC4</color>
+
+    <!-- Shimmer -->
+    <color name="shimmerBase">#E0E0E0</color>
+    <color name="shimmerHighlight">#F5F5F5</color>
+</resources>

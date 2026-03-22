@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hand making ASL letter "I Love You" sign -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Palm -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,80 Q20,60 25,40 Q28,25 40,22 Q52,20 55,30 Q58,20 68,22 Q78,22 80,35 Q82,45 78,60 L75,80 Q65,90 50,92 Q35,90 30,80 Z" />
+    <!-- Thumb -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M25,50 Q15,42 18,32 Q22,24 30,28 Q35,32 32,42 Z" />
+    <!-- Index finger extended -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52,30 Q50,15 55,8 Q60,2 66,6 Q70,12 66,25 Q63,32 58,33 Z" />
+    <!-- Pinky extended -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M72,35 Q76,22 82,18 Q88,16 90,22 Q92,30 86,40 Q82,46 76,44 Z" />
+    <!-- Stroke -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#5B6BF5"
+        android:strokeWidth="3"
+        android:pathData="M30,80 Q20,60 25,40 Q28,25 40,22 Q52,20 55,30 Q58,20 68,22 Q78,22 80,35 Q82,45 78,60 L75,80 Q65,90 50,92 Q35,90 30,80 Z" />
+</vector>
